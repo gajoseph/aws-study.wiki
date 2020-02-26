@@ -7,5 +7,9 @@ Welcome to the aws-study wiki!
 ### list All SNS topics
     * aws sns list-topics
 
-### Delete All SNS topics
+### Delete a SNS topic
     * aws sns delete-topic --topic-arn arn:aws:sns:us-east-1:229695683249:george-topic
+
+### Delete all SNS topics 
+    * aws sns list-topics  --query Topics[*].{id:TopicArn} --output text | xargs -I {} aws sns delete-topic --topic-arn {}
+ 
