@@ -16,4 +16,4 @@ Welcome to the aws-study wiki!
 ### SNS list subscriptions by list of topics 
     * aws sns list-topics --query Topics[*].{id:TopicArn} --output text | xargs -I {} aws sns list-subscriptions-by-topic --topic-arn {}
 ### SNS::Create email subscription 
-    * aws sns subscribe --topic-arn:aws:sns:us-east-1:222222222:Matillion_sns  --protocol email --notification-endpoint myemail@mydomain.com
+    * aws sns subscribe --topic-arn:aws:sns:us-east-1:222222222:Gorge-topic--protocol email --notification-endpoint myemail@mydomain.com
