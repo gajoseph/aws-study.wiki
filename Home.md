@@ -10,8 +10,8 @@ Welcome to the aws-study wiki!
 ### Delete a SNS topic
     * aws sns delete-topic --topic-arn arn:aws:sns:us-east-1:229695683249:george-topic
 
-### Delete all SNS topics 
-    * aws sns list-topics  --query Topics[*].{id:TopicArn} --output text | xargs -I {} aws sns delete-topic --topic-arn {}
+### Delete list of SNS topics 
+    * aws sns list-topics --query Topics[*].{id:TopicArn} --output text | xargs -I {} aws sns delete-topic --topic-arn {}
  
-### SNS list subscriptions by topic 
-    * aws sns list-topics  --query Topics[*].{id:TopicArn} --output text | xargs -I {} aws sns list-subscriptions-by-topic --topic-arn {}
+### SNS list subscriptions by list of topics 
+    * aws sns list-topics --query Topics[*].{id:TopicArn} --output text | xargs -I {} aws sns list-subscriptions-by-topic --topic-arn {}
