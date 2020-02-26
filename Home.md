@@ -1,0 +1,11 @@
+Welcome to the aws-study wiki!
+
+# AWS SNS Q
+### Create a Topic using CLI
+    * aws sns create-topic --name george-topic
+
+### list All SNS topics
+    * aws sns list-topics
+
+### Delete All SNS topics
+    * aws sns delete-topic --topic-arn arn:aws:sns:us-east-1:229695683249:george-topic
