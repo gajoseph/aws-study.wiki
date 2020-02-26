@@ -13,3 +13,5 @@ Welcome to the aws-study wiki!
 ### Delete all SNS topics 
     * aws sns list-topics  --query Topics[*].{id:TopicArn} --output text | xargs -I {} aws sns delete-topic --topic-arn {}
  
+### SNS list subscriptions by topic 
+    * aws sns list-topics  --query Topics[*].{id:TopicArn} --output text | xargs -I {} aws sns list-subscriptions-by-topic --topic-arn {}
