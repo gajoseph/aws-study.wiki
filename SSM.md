@@ -1,3 +1,5 @@
+[aws-study/wiki](aws-study/wiki)
+
 # SSM
 
 ### Get a paramter info 
