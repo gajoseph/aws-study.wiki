@@ -1,4 +1,4 @@
-[aws-study/wiki](aws-study/wiki)
+[aws-study](aws-study)
 
 # SSM
 
