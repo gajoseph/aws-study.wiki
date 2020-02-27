@@ -1,4 +1,4 @@
-[https://github.com/gajoseph/aws-study/wiki](https://github.com/gajoseph/aws-study/wiki)[aws-study](aws-study)
+[https://github.com/gajoseph/aws-study/wiki] (home)
 
 # SSM
 
