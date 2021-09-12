@@ -11,10 +11,6 @@ kite,
 rainbow brackets, https://plugins.jetbrains.com/plugin/10080-rainbow-brackets
 
 |===
-* kite
-
-* String Manipulation
-* logging coming from java bg
 
 === *Logging settings*
 
