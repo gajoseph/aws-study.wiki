@@ -1,3 +1,0 @@
-* kite
-
-* String Manipulation

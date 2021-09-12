@@ -1,0 +1,20 @@
+* kite
+
+* String Manipulation
+* logging coming from java bg
+
+=== *Logging setting*
+
+     logFile = __prop_dict["logfilepath"] + sys.argv[0].split("/")[-1][0:-3] + "_" + os.getlogin() + "_" + time.strftime(
+        '%Y%m%d%H%M%S') + ".log"
+    """
+    LOGGING SETTINGS
+    """
+    logging.basicConfig(
+        filename=logFile
+        , level=logging.DEBUG
+        , format=__prop_dict["log.format"]
+        , datefmt=__prop_dict["log.date.format"]
+    )
+    root = logging.getLogger()
+    ch = logging.StreamHandler(sys.stderr)
