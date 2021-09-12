@@ -3,7 +3,7 @@
 * String Manipulation
 * logging coming from java bg
 
-=== *Logging setting*
+=== *Logging settings*
 
      logFile = __prop_dict["logfilepath"] + sys.argv[0].split("/")[-1][0:-3] + "_" + os.getlogin() + "_" + time.strftime(
         '%Y%m%d%H%M%S') + ".log"
@@ -18,3 +18,9 @@
     )
     root = logging.getLogger()
     ch = logging.StreamHandler(sys.stderr)
+
+=== *Logging properties*
+
+    LOG.FORMAT=%(asctime)s - [%(levelname)s] - [%(filename)s:%(lineno)d]: %(message)s
+    LOG.DATE.FORMAT=[%m/%d/%Y %I:%M:%S %p]
+
