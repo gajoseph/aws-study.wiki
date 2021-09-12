@@ -24,3 +24,9 @@
     LOG.FORMAT=%(asctime)s - [%(levelname)s] - [%(filename)s:%(lineno)d]: %(message)s
     LOG.DATE.FORMAT=[%m/%d/%Y %I:%M:%S %p]
 
+=== *Log file name*
+    log file name : runLoadTablesBySA_TGAJ2_20210912141220
+
+=== *Log file content*    
+    [09/12/2021 02:12:20 PM] - [INFO] - [baseclass.py:13]: Constructor called, for <class '__main__.tableGene'>
+
