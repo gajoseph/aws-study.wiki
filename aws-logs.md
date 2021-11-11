@@ -1,0 +1,1 @@
+aws logs tail /aws-glue/jobs/logs-v2 --follow --profile myprofile  --region us-east-1
